@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.pyc
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Output directories and generated files
+images/
+output/
+*_images/
+*.jpg
+*.png
+*.csv
+!example_input.csv
+streetview_locations.csv
+monaco_images/
+usa_images/
+russia_images/
+*.jpg
+*.png
+
+# API keys and secrets (NEVER commit these)
+*.key
+.env
+.env.local
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and test files
+test.py
+abc.py
+*.tmp
+*.log
+*.bak
+*~
+
+# Lock files (optional - uncomment if you want to ignore)
+# uv.lock
+# poetry.lock
+
+
